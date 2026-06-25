@@ -34,7 +34,7 @@ This project was developed as part of an internship/academic learning activity t
 
 * HTML5
 * CSS3
-* JavaScript (Vanilla JS)
+* JavaScript
 
 ---
 
