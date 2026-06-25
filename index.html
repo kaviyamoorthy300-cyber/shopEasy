@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopEasy</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+🛍 ShopEasy
+</div>
+
+<input
+type="text"
+id="search"
+placeholder="Search products..."
+>
+
+<div class="cart-icon" onclick="openCart()">
+🛒 Cart
+</div>
+
+</nav>
+
+<section class="hero">
+
+<h1>Welcome to ShopEasy</h1>
+
+<p>Best Deals Everyday 🔥</p>
+
+</section>
+
+<section class="categories">
+
+<button onclick="filterCategory('All')">All</button>
+
+<button onclick="filterCategory('Electronics')">
+Electronics
+</button>
+
+<button onclick="filterCategory('Fashion')">
+Fashion
+</button>
+
+<button onclick="filterCategory('Home')">
+Home
+</button>
+
+<button onclick="filterCategory('Beauty')">
+Beauty
+</button>
+
+</section>
+
+<h2 class="section-title">
+🔥 Featured Products
+</h2>
+
+<div class="main-container">
+
+<div id="products"></div>
+
+<div class="cart">
+
+<h2>Shopping Cart</h2>
+
+<div id="cart-items"></div>
+
+<h3>Total: ₹<span id="total">0</span></h3>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+<footer>
+
+<p>
+© 2026 ShopEasy |
+Designed by Muh
+</p>
+
+</footer>
+<div id="popup" class="popup">
+
+<div class="popup-content">
+
+<span id="closePopup">❌</span>
+
+<h2 id="popupTitle"></h2>
+
+<p id="popupPrice"></p>
+
+</div>
+
+</div>
+<div id="checkoutModal" class="modal">
+
+<div class="modal-content">
+
+<h2>Proceed to Buy</h2>
+
+<input type="text" placeholder="Full Name">
+
+<input type="tel" placeholder="Mobile Number">
+
+<textarea placeholder="Address"></textarea>
+
+<input type="text" placeholder="City">
+
+<input type="text" placeholder="Pincode">
+
+<select>
+<option>Select Payment Method</option>
+<option>Cash On Delivery</option>
+<option>UPI</option>
+<option>Credit Card</option>
+<option>EMI Option</option>
+</select>
+
+<button onclick="placeOrder()">
+Place Order
+</button>
+
+<button onclick="closeModal()">
+Cancel
+</button>
+
+</div>
+
+</div>
+<div id="cartDrawer">
+
+<div class="cart-header">
+
+<h2>🛒 Your Cart</h2>
+
+<button onclick="closeCart()">✖</button>
+
+</div>
+
+<div class="cart-body">
+
+<h3>Order Summary</h3>
+
+<p>Items: ₹4999</p>
+
+<p>Delivery: FREE</p>
+
+<p>Total: ₹4999</p>
+
+<hr>
+
+<input
+type="text"
+placeholder="Apply Coupon"
+>
+
+<select>
+
+<option>Select EMI Option</option>
+
+<option>3 Months EMI</option>
+
+<option>6 Months EMI</option>
+
+<option>12 Months EMI</option>
+
+</select>
+
+<p>
+📦 Delivery by Tomorrow
+</p>
+
+<button onclick="openModal()">
+
+Proceed to Buy
+
+</button>
+
+</div>
+
+</div>
+</body>
+</html>
